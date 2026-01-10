@@ -343,64 +343,48 @@ color:blue
     margin-right: 15px;
     flex-shrink: 0; 
 }
- @media (max-width: 768px) {
 
-    .container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .right-content h2 {
-        font-size: 32px; 
-    
-    }
-    .feature-list li {
-        justify-content: flex-start;
-        text-align: left;
-    }
-}
 .cta-section {
-    padding: 50px 20px; /* উপরে-নিচে গ্যাপ এবং ডানে-বামে সেইফ জোন */
+    padding: 50px 20px; 
     display: flex;
     justify-content: center;
 }
 
-/* অফ-হোয়াইট রঙের বক্সটি (কার্ডের মতো দেখতে) */
+
 .cta-container {
-    background-color: #FDFCF9; /* ক্রিম বা অফ-হোয়াইট ব্যাকগ্রাউন্ড */
+    background-color: #a1a09b; 
     width: 100%;
-    max-width: 1100px; /* মেইন কন্টেইনারের সমান চওড়া */
-    padding: 80px 20px; /* Pixso ডিজাইন অনুযায়ী প্যাডিং */
-    border-radius: 20px; /* কোণাগুলো গোল করার জন্য */
-    text-align: center; /* সব লেখা মাঝখানে থাকবে */
-    box-shadow: 0 4px 6px rgba(0,0,0,0.02); /* খুব হালকা ছায়া (অপশনাল) */
+    max-width: 1100px; 
+    padding: 80px 20px; 
+    border-radius: 20px;
+    text-align: center; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02); 
 }
 
-/* শিরোনাম (Ready To Think More Clearly?) */
+
 .cta-container h2 {
     font-size: 2.2rem;
     color: #111;
     font-weight: 700;
     margin-bottom: 20px;
-    font-family: 'Inter', sans-serif; /* আপনার ফন্ট ফ্যামিলি */
+    font-family: 'Inter', sans-serif; 
 }
 
-/* ছোট প্যারাগ্রাফ টেক্সট */
 .cta-description {
-    color: #666;
+    color: #ecdbdb;
     font-size: 1.1rem;
     line-height: 1.6;
     margin-bottom: 30px;
 }
 
-/* সবুজ বাটন ডিজাইন */
+
 .cta-btn {
     display: inline-block;
-    background-color: #489965; /* ডিজাইনের সাথে মিল রাখা সবুজ রঙ */
+    background-color: #489965; 
     color: #fff;
     padding: 15px 30px;
-    border-radius: 8px; /* বাটনের কোণা গোল */
-    text-decoration: none; /* লিংকের নিচের দাগ সরাবে */
+    border-radius: 8px; 
+    text-decoration: none; 
     font-weight: 600;
     font-size: 1rem;
     transition: background 0.3s;
@@ -408,12 +392,11 @@ color:blue
 }
 
 .cta-btn:hover {
-    background-color: #3a7d52; /* মাউস নিলে একটু গাঢ় হবে */
+    background-color: #3a7d52; 
 }
 
-/* একদম নিচের ছোট লেখা (Free during early access...) */
 .cta-note {
-    color: #888;
+    color: #665f5f;
     font-size: 0.9rem;
     margin-top: 10px;
 }
@@ -425,7 +408,7 @@ color:blue
     padding: 60px 0 30px 0;    
     color:white;         
     margin-top: 50px;          
-
+}
 
 .footer-top {
     display: flex;
@@ -443,7 +426,7 @@ color:blue
 
 
 .social-area {
-    text-align: right; 
+    text-align: right; }
 
 .social-title {
     display: block;
@@ -478,7 +461,7 @@ color:blue
     margin-bottom: 25px;
 }
 
-}
+
 
 .footer-bottom p {
     font-size: 14px;
@@ -488,6 +471,6 @@ color:blue
 
 
 
-}
+
 
 

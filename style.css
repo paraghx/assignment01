@@ -1,0 +1,510 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    justify-content: space-between;
+    width: 1600px;
+    height: 92px;
+    padding: 16px 120px;
+    background-color: #FFFFFF;
+    border-bottom: 1PX solid #E5E5E5;
+
+}
+.navbar ul {
+    display: flex;
+   align-items: center;
+    padding: 15px 50px;
+    text-decoration: none;
+    gap: 40px;
+list-style: none;
+}
+.navbar ul li a {
+text-decoration: none;
+color:black
+
+}
+.navbar ul li a:hover{
+color:blue
+}
+.navbar .btn {
+    padding:12.5px 16px ;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+}
+.btn:hover{
+    color: red;
+}
+
+.hero {
+    
+    background-image: linear-gradient(rgba(13, 27, 42, 0.85), rgba(13, 27, 42, 0.85)), url('../assets/hero-bg.png');
+    
+   
+    background-size: cover;     
+    background-position: center;
+    background-repeat: no-repeat;
+    
+   
+    height: 100vh;             
+    display: flex;             
+    align-items: center;       
+    justify-content: center;    
+    text-align: center;         
+    color: white;               
+    padding: 0 20px;           
+}
+
+
+.hero-content {
+    max-width: 800px;
+}
+
+
+.badge {
+    display: inline-block;
+    background-color: white;
+    color: #2e7d32;    
+    padding: 8px 16px;
+    border-radius: 50px; 
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.badge:hover{
+
+    color: #2e7d32;
+}
+
+/*  1st seronam  */
+.hero h1 {
+    font-size: 56px;    
+    font-weight: 800;    
+    line-height: 1.2;  
+    margin-bottom: 20px;
+}
+
+
+
+.hero p {
+    font-size: 18px;
+    color: #cccccc;   
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 600px;   
+    margin-left: auto;   
+    margin-right: auto;
+}
+
+/* nicher dui batton */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;          
+}
+
+
+.hero .btn {
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* nicher ba pasher batton er jonno*/
+.btn.primary {
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #4CAF50;
+}
+.btn.primary:hover {
+    background-color: #388E3C; 
+}
+
+/* Dan pasher button er jonno*/
+.btn.outline {
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3); 
+    color: white;
+}
+.btn.outline:hover {
+    border-color: rgb(202, 36, 36);     
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+
+/* 3ed section*/
+:root {
+    --primary-text: #001931;  
+    --secondary-text: #546b82;
+    --accent-red: #ff5c5c; 
+    --bg-white: #ffffff;
+}
+
+
+
+
+.features-section {
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1368px; 
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 48px; 
+    font-weight: 700;
+    color: var(--primary-text);
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.section-header p {
+    font-size: 18px;
+    color: var(--secondary-text);
+    font-weight: 400;
+}
+
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px;
+}
+
+
+.feature-card {
+    background: var(--bg-white);
+    padding: 40px 24px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    border: 1px solid rgba(0,0,0,0.05); 
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: var(--accent-red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px auto;
+}
+
+.icon-box i {
+    font-size: 24px;
+    color: white;
+}
+
+
+.feature-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-text);
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: var(--secondary-text);
+    line-height: 1.6;
+}
+
+
+@media (max-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .section-header h2 {
+        font-size: 36px;
+    }
+} 
+
+@media (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr; 
+    }
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* 4th*/
+
+.solution-section {
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    max-width: 1360px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px; 
+}
+
+ 
+.left-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.left-content img.main-diagram {
+    max-width: 100%;
+    height: auto;
+}
+
+.right-content {
+    flex: 1;
+    max-width: 700px; 
+}
+
+
+.sub-title {
+    color: #22c55e;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+.right-content h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2; 
+    color: #0f172a; 
+    margin-bottom: 25px;
+}
+
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #475569; 
+    margin-bottom: 30px;
+}
+
+
+.feature-list {
+    list-style: none;
+}
+
+.feature-list li {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #334155;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+
+.check-icon {
+    background-color: #22c55e;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%; 
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    margin-right: 15px;
+    flex-shrink: 0; 
+}
+ @media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .right-content h2 {
+        font-size: 32px; 
+    
+    }
+    .feature-list li {
+        justify-content: flex-start;
+        text-align: left;
+    }
+}
+.cta-section {
+    padding: 50px 20px; /* উপরে-নিচে গ্যাপ এবং ডানে-বামে সেইফ জোন */
+    display: flex;
+    justify-content: center;
+}
+
+/* অফ-হোয়াইট রঙের বক্সটি (কার্ডের মতো দেখতে) */
+.cta-container {
+    background-color: #FDFCF9; /* ক্রিম বা অফ-হোয়াইট ব্যাকগ্রাউন্ড */
+    width: 100%;
+    max-width: 1100px; /* মেইন কন্টেইনারের সমান চওড়া */
+    padding: 80px 20px; /* Pixso ডিজাইন অনুযায়ী প্যাডিং */
+    border-radius: 20px; /* কোণাগুলো গোল করার জন্য */
+    text-align: center; /* সব লেখা মাঝখানে থাকবে */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02); /* খুব হালকা ছায়া (অপশনাল) */
+}
+
+/* শিরোনাম (Ready To Think More Clearly?) */
+.cta-container h2 {
+    font-size: 2.2rem;
+    color: #111;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif; /* আপনার ফন্ট ফ্যামিলি */
+}
+
+/* ছোট প্যারাগ্রাফ টেক্সট */
+.cta-description {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* সবুজ বাটন ডিজাইন */
+.cta-btn {
+    display: inline-block;
+    background-color: #489965; /* ডিজাইনের সাথে মিল রাখা সবুজ রঙ */
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 8px; /* বাটনের কোণা গোল */
+    text-decoration: none; /* লিংকের নিচের দাগ সরাবে */
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s;
+    margin-bottom: 20px;
+}
+
+.cta-btn:hover {
+    background-color: #3a7d52; /* মাউস নিলে একটু গাঢ় হবে */
+}
+
+/* একদম নিচের ছোট লেখা (Free during early access...) */
+.cta-note {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+
+/* ---7th-footer-*/
+.footer-section {
+    background-color: #0B0D17; 
+    padding: 60px 0 30px 0;    
+    color:white;         
+    margin-top: 50px;          
+
+
+.footer-top {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding-bottom: 30px;
+}
+
+
+.footer-logo img {
+    width: 120px; 
+    height: auto;
+    
+}
+
+
+.social-area {
+    text-align: right; 
+
+.social-title {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 15px; 
+}
+
+.social-icons img {
+    width: 24px;  
+    height: 24px;
+    
+   
+}
+
+.social-icons img:hover {
+    opacity: 0.8; 
+}
+
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background-color: #2D3748; 
+    margin-bottom: 25px;
+}
+
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #A0AEC0; 
+}
+
+
+
+
+}
+
+
